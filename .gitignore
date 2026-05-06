@@ -1,0 +1,21 @@
+# Build outputs
+*.exe
+*.obj
+*.o
+*.ilk
+*.pdb
+
+# IDE and editor files
+.vscode/
+.idea/
+*.suo
+*.user
+*.vcxproj.user
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Office temporary files
+~$*
